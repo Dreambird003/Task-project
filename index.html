@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Tasks</title>
+    <!-- Use Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="app-container">
+        <header>
+            <h1>Tasks</h1>
+            <p id="taskCount">0 active tasks</p>
+        </header>
+
+        <form id="taskForm" class="task-form">
+            <input type="text" id="taskInput" placeholder="What needs to be done?" autocomplete="off" required>
+            <button type="submit" id="addBtn">Add</button>
+        </form>
+
+        <div class="task-list-container">
+            <ul id="taskList"></ul>
+        </div>
+        
+        <footer>
+            <div class="filters" id="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            <button id="clearCompletedBtn" class="clear-btn">Clear Completed</button>
+        </footer>
+    </div>
+
+    <!-- Check icon SVG for js usage -->
+    <template id="check-icon">
+        <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+    </template>
+    <!-- Trash icon SVG for js usage -->
+    <template id="trash-icon">
+        <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v6a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd"></path></svg>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
